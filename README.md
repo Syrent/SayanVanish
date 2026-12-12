@@ -128,7 +128,7 @@ The dependency artifact for the main API is `sayanvanish-api`.
 
 **Platform-Specific Dependencies**
 
-For platform-specific dependencies, the artifact ID follows the format `sayanvanish-<platform>`. Examples include `sayanvanish-paper` and `sayanvanish-proxy-velocity`.
+For platform-specific dependencies, the artifact ID follows the format `sayanvanish-<platform>`. Examples include `sayanvanish-bukkit` and `sayanvanish-proxy-velocity`.
 
 **In Maven**
 
